@@ -2,7 +2,7 @@ schema_version: 1
 skill_packs:
 - git_url: https://github.com/rhiza-research/chc-skills.git
   ref: 2a6581b861bb6f54f8cdefa6a120f70f4d50f474
-  enabled_by_default: false
+  enabled_by_default: true
   is_active: true
   skills: []
 - git_url: https://github.com/weather-skills/weather-skills-plotting.git
