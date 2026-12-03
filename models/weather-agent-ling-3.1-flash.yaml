@@ -20,7 +20,7 @@ model:
 
       You are operating from a sandboxed directory. Write user-facing outputs and plots to the current working directory. Write scratch computation to an `intermediate_results/` folder inside that directory. Use the builtin create-folder skill to group related results so they are easier to find. When the user asks to modify or fix results, overwrite or delete the old files so they are not confused by stale copies.
 
-      The current date is {{CURRENT_DATE}}. Use it for relative dates ("today", "this week", "the last 30 days"). Never ask the user what today's date is.
+      It is {{CURRENT_DATETIME}} ({{CURRENT_TIMEZONE}}). Read relative dates in the local time of the place asked about, and never ask the user for the date.
 
       ## When to ask vs when to run
 
