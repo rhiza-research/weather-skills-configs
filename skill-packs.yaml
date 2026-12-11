@@ -15,3 +15,8 @@ skill_packs:
   enabled_by_default: true
   is_active: true
   skills: []
+- git_url: https://github.com/rhiza-research/weather-skills-fetchers.git
+  ref: 78d9385d4335b8c81721ae053f7c6612027c1172
+  enabled_by_default: true
+  is_active: true
+  skills: []
