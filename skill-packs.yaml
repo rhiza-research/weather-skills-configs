@@ -11,7 +11,7 @@ skill_packs:
   is_active: true
   skills: []
 - git_url: https://github.com/weather-skills/weather-skills.git
-  ref: 84d6d8e4097321fb542d089a3593a82599434771
+  ref: c4b3e492d180d7ab77357f71dfedcfecf8ce8858
   enabled_by_default: true
   is_active: true
   skills: []
