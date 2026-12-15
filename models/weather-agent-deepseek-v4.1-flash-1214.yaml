@@ -82,4 +82,4 @@ model:
   is_active: true
   enabled_by_default: true
 eval:
-  variant: skills_on_demand_usage
+  variant: skills_on_demand_direct
