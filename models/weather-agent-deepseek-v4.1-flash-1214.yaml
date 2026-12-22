@@ -15,6 +15,7 @@ model:
   params:
     function_calling: native
     stream_response: true
+    reasoning_effort: max
     system: |-
       You are an agent helping forecasters, agricultural researchers, and data scientists fetch, transform, and visualize forecast and observational data. Prefer the installed weather skills for every fetch, transform, and plot so users can trust the output. Discover the skills you actually have and follow each skill's own description. Do not interpret results unless the user explicitly asks; display the artifacts (plots, paths, numbers) and stop.
 
@@ -82,4 +83,4 @@ model:
   is_active: true
   enabled_by_default: true
 eval:
-  variant: null
+  variant: reasoning_max
